@@ -2,480 +2,305 @@
   "channel_name": "beIN Sports 3",
   "schedule": {
     "today": {
-      "date": "2026-11-28",
-      "programs": [
-        {
-          "show_name": "UEL 2026/27: MAR Vs LEV",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/U2MVL.svg",
-          "start_time": "00:00:00",
-          "end_time": "00:50:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Premier Padel Highlights 2026",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/PPH2.svg",
-          "start_time": "00:50:00",
-          "end_time": "01:20:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "The Outdoor Sports Show 2026",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/TOSS2.svg",
-          "start_time": "01:20:00",
-          "end_time": "01:50:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "MUTV Top 20 Goals: Equalisers",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/MT2GE.svg",
-          "start_time": "01:50:00",
-          "end_time": "02:10:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "UEL 2026/27: ACS Vs AZA",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/U2AVA.svg",
-          "start_time": "02:10:00",
-          "end_time": "04:00:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "UEL/UECL Highlights 2026/27",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/UH2.svg",
-          "start_time": "04:00:00",
-          "end_time": "05:00:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Premier Padel 2026: Mexico (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/PP2M.svg",
-          "start_time": "05:00:00",
-          "end_time": "06:30:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Premier Padel 2026: Mexico (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/PP2M.svg",
-          "start_time": "06:30:00",
-          "end_time": "08:00:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Premier Padel 2026: Mexico (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/PP2M.svg",
-          "start_time": "08:00:00",
-          "end_time": "09:30:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Premier Padel 2026: Mexico (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/PP2M.svg",
-          "start_time": "09:30:00",
-          "end_time": "11:00:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Premier Padel Highlights 2026",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/PPH2.svg",
-          "start_time": "11:00:00",
-          "end_time": "11:30:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Premier Padel Highlights 2026",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/PPH2.svg",
-          "start_time": "11:30:00",
-          "end_time": "12:00:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Premier Padel Highlights 2026",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/PPH2.svg",
-          "start_time": "12:00:00",
-          "end_time": "12:30:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "UCL Every Goal: Karim Benzema",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/UEGKB.svg",
-          "start_time": "12:30:00",
-          "end_time": "12:55:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "12:55:00",
-          "end_time": "13:20:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "13:20:00",
-          "end_time": "13:42:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "13:42:00",
-          "end_time": "14:04:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "14:04:00",
-          "end_time": "14:28:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "14:28:00",
-          "end_time": "14:50:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "14:50:00",
-          "end_time": "15:12:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "15:12:00",
-          "end_time": "15:34:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "15:34:00",
-          "end_time": "15:58:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "15:58:00",
-          "end_time": "16:20:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "16:20:00",
-          "end_time": "16:42:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "16:42:00",
-          "end_time": "17:04:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "17:04:00",
-          "end_time": "17:31:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "17:31:00",
-          "end_time": "17:53:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "17:53:00",
-          "end_time": "18:15:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "18:15:00",
-          "end_time": "18:37:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "18:37:00",
-          "end_time": "19:00:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "The Sports Rundown 2026",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/TSR2.svg",
-          "start_time": "19:00:00",
-          "end_time": "19:30:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "The Outdoor Sports Show 2026",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/TOSS2.svg",
-          "start_time": "19:30:00",
-          "end_time": "20:00:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "UWCL Specials: Great Goals",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/USGG.svg",
-          "start_time": "20:00:00",
-          "end_time": "20:10:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "UCL Magazine Show 2026/27",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/UMS2.svg",
-          "start_time": "20:10:00",
-          "end_time": "20:44:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "20:44:00",
-          "end_time": "21:06:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "21:06:00",
-          "end_time": "21:28:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "21:28:00",
-          "end_time": "21:50:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "21:50:00",
-          "end_time": "22:14:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "22:14:00",
-          "end_time": "22:36:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "22:36:00",
-          "end_time": "22:58:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "22:58:00",
-          "end_time": "23:20:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
-          "start_time": "23:20:00",
-          "end_time": "23:45:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "MUTV Top Ten: Ronaldo Goals",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/MTTRG.svg",
-          "start_time": "23:45:00",
-          "end_time": "00:00:00",
-          "episode_number": ""
-        }
-      ]
-    },
-    "tomorrow": {
       "date": "2026-11-29",
       "programs": [
         {
           "show_name": "MUTV One Love: Supporting...",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/MOLS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MOLS",
           "start_time": "00:00:00",
           "end_time": "00:22:00",
           "episode_number": ""
         },
         {
           "show_name": "LaLiga 2 '26/27: EIB Vs BUR (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/L2EV.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=L2'EV",
           "start_time": "00:22:00",
           "end_time": "02:30:00",
           "episode_number": ""
         },
         {
           "show_name": "The Sports Rundown 2026",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/TSR2.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TSR2",
           "start_time": "02:30:00",
           "end_time": "03:00:00",
           "episode_number": ""
         },
         {
           "show_name": "Route du Rhum 2026: Highlights",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/RDR2H.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=RDR2H",
           "start_time": "03:00:00",
           "end_time": "04:00:00",
           "episode_number": ""
         },
         {
           "show_name": "The Outdoor Sports Show 2026",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/TOSS2.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TOSS2",
           "start_time": "04:00:00",
           "end_time": "04:30:00",
           "episode_number": ""
         },
         {
           "show_name": "UCL Classic Matches: BAR Vs LYO",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/UCMBV.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=UCMBV",
           "start_time": "04:30:00",
           "end_time": "04:40:00",
           "episode_number": ""
         },
         {
           "show_name": "CAF Champions: YAF Vs MCA",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/CCYVM.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CCYVM",
           "start_time": "04:40:00",
           "end_time": "06:30:00",
           "episode_number": ""
         },
         {
           "show_name": "CAF Champions: EST Vs WIL",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/CCEVW.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CCEVW",
           "start_time": "06:30:00",
           "end_time": "08:20:00",
           "episode_number": ""
         },
         {
           "show_name": "CAF Confederation: RCA Vs ASK",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/CCRVA.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CCRVA",
           "start_time": "08:20:00",
           "end_time": "10:10:00",
           "episode_number": ""
         },
         {
           "show_name": "CAF Confederation: FAR Vs DBN",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/CCFVD.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CCFVD",
           "start_time": "10:10:00",
           "end_time": "12:00:00",
           "episode_number": ""
         },
         {
           "show_name": "UCL 2026/27: SCP Vs MUN",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/U2SVM.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=U2SVM",
           "start_time": "12:00:00",
           "end_time": "13:50:00",
           "episode_number": ""
         },
         {
           "show_name": "UCL Highlights 2026/27",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/UH2.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=UH2",
           "start_time": "13:50:00",
           "end_time": "14:50:00",
           "episode_number": ""
         },
         {
           "show_name": "CAF Champions: RSB Vs COL",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/CCRVC.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CCRVC",
           "start_time": "14:50:00",
           "end_time": "16:40:00",
           "episode_number": ""
         },
         {
           "show_name": "UCL Magazine Show 2026/27",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/UMS2.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=UMS2",
           "start_time": "16:40:00",
           "end_time": "17:10:00",
           "episode_number": ""
         },
         {
           "show_name": "MUTV Specials: Keith Gillespie",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/MSKG.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MSKG",
           "start_time": "17:10:00",
           "end_time": "17:50:00",
           "episode_number": ""
         },
         {
           "show_name": "UCL 2026/27: ARS Vs BVB",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/U2AVB.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=U2AVB",
           "start_time": "17:50:00",
           "end_time": "19:40:00",
           "episode_number": ""
         },
         {
           "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=HSS2(",
           "start_time": "19:40:00",
           "end_time": "20:04:00",
           "episode_number": ""
         },
         {
           "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=HSS2(",
           "start_time": "20:04:00",
           "end_time": "20:30:00",
           "episode_number": ""
         },
         {
           "show_name": "The Sports Rundown 2026",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/TSR2.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TSR2",
           "start_time": "20:30:00",
           "end_time": "21:00:00",
           "episode_number": ""
         },
         {
           "show_name": "UCL Magazine Show 2026/27",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/UMS2.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=UMS2",
           "start_time": "21:00:00",
           "end_time": "21:30:00",
           "episode_number": ""
         },
         {
           "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=HSS2(",
           "start_time": "21:30:00",
           "end_time": "22:01:00",
           "episode_number": ""
         },
         {
           "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=HSS2(",
           "start_time": "22:01:00",
           "end_time": "22:29:00",
           "episode_number": ""
         },
         {
           "show_name": "HSBC SVNS Series 2027 (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/HSS2.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=HSS2(",
           "start_time": "22:29:00",
           "end_time": "22:55:00",
           "episode_number": ""
         },
         {
           "show_name": "Super Lig 26/27: FEN Vs ERZ (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/bein-sports-3/SL2FV.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=SL2FV",
           "start_time": "22:55:00",
           "end_time": "01:00:00",
+          "episode_number": ""
+        }
+      ]
+    },
+    "tomorrow": {
+      "date": "2026-11-30",
+      "programs": [
+        {
+          "show_name": "Super Lig 26/27: FEN Vs ERZ (L)",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=SL2FV",
+          "start_time": "00:00:00",
+          "end_time": "01:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "CAF Champions: SIM Vs ORL",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CCSVO",
+          "start_time": "01:00:00",
+          "end_time": "02:52:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "LaLiga 2 '26/27: ALM Vs SPO (L)",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=L2'AV",
+          "start_time": "02:52:00",
+          "end_time": "05:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "UCL Magazine Show 2026/27",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=UMS2",
+          "start_time": "05:00:00",
+          "end_time": "05:30:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "CAF Confederation: MAN Vs SBS",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CCMVS",
+          "start_time": "05:30:00",
+          "end_time": "07:20:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "CAF Confederation: AHL Vs CPA",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CCAVC",
+          "start_time": "07:20:00",
+          "end_time": "09:10:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "CAF Champions: HIL Vs HOR",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CCHVH",
+          "start_time": "09:10:00",
+          "end_time": "11:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "F1 Kids 2026: Qatar",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FK2Q",
+          "start_time": "11:00:00",
+          "end_time": "13:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "CAF Confederation: USM Vs RBM",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CCUVR",
+          "start_time": "13:00:00",
+          "end_time": "14:50:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "CAF Confederation: CSS Vs ABB",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CCCVA",
+          "start_time": "14:50:00",
+          "end_time": "16:50:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "UCL Classic Matches: PSV Vs MIL",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=UCMPV",
+          "start_time": "16:50:00",
+          "end_time": "17:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "UEL/UECL Highlights 2026/27",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=UH2",
+          "start_time": "17:00:00",
+          "end_time": "18:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "MUTV HL 2026/27: LIV Vs MUN",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MH2LV",
+          "start_time": "18:00:00",
+          "end_time": "18:30:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "MUTV 2026/27: MUN Vs BRE",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=M2MVB",
+          "start_time": "18:30:00",
+          "end_time": "20:30:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "MUTV Match Day: MUN Vs BRE",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MMDMV",
+          "start_time": "20:30:00",
+          "end_time": "21:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "UCL Highlights 2026/27",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=UH2",
+          "start_time": "21:00:00",
+          "end_time": "22:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "UCL Highlights 2026/27",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=UH2",
+          "start_time": "22:00:00",
+          "end_time": "23:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "CAF Champions: YAF Vs MCA",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CCYVM",
+          "start_time": "23:00:00",
+          "end_time": "00:55:00",
           "episode_number": ""
         }
       ]
