@@ -2,228 +2,214 @@
   "channel_name": "Celestial Movies",
   "schedule": {
     "today": {
-      "date": "2026-11-30",
-      "programs": [
-        {
-          "show_name": "Night Watch",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/NW.svg",
-          "start_time": "00:00:00",
-          "end_time": "01:25:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Fierce Cop",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/FC.svg",
-          "start_time": "01:25:00",
-          "end_time": "02:55:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Whatever You Want",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/WYW.svg",
-          "start_time": "02:55:00",
-          "end_time": "04:35:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Sex Beyond The Grave",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/SBTG.svg",
-          "start_time": "04:35:00",
-          "end_time": "05:55:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "The Macaque Monkey",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/TMM.svg",
-          "start_time": "05:55:00",
-          "end_time": "07:20:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Jealousy",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/J.svg",
-          "start_time": "07:20:00",
-          "end_time": "08:50:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Out Of The Dark",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/OOTD.svg",
-          "start_time": "08:50:00",
-          "end_time": "10:15:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Maybe It's Love",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/MIL.svg",
-          "start_time": "10:15:00",
-          "end_time": "11:45:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Skyline Cruisers",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/SC.svg",
-          "start_time": "11:45:00",
-          "end_time": "13:15:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Doubles Cause Troubles",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/DCT.svg",
-          "start_time": "13:15:00",
-          "end_time": "14:55:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Look For A Star",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/LFAS.svg",
-          "start_time": "14:55:00",
-          "end_time": "16:55:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Bangkok Storm",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/BS.svg",
-          "start_time": "16:55:00",
-          "end_time": "18:20:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Behind The Yellow Line",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/BTYL.svg",
-          "start_time": "18:20:00",
-          "end_time": "20:00:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "From Beijing With Love",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/FBWL.svg",
-          "start_time": "20:00:00",
-          "end_time": "21:25:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "The Medallion",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/TM.svg",
-          "start_time": "21:25:00",
-          "end_time": "22:55:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Face To Face",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/FTF.svg",
-          "start_time": "22:55:00",
-          "end_time": "00:30:00",
-          "episode_number": ""
-        }
-      ]
-    },
-    "tomorrow": {
       "date": "2026-12-01",
       "programs": [
         {
-          "show_name": "Face To Face",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/FTF.svg",
-          "start_time": "00:00:00",
-          "end_time": "00:30:00",
-          "episode_number": ""
-        },
-        {
           "show_name": "Fight Back To School",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/FBTS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FBTS",
           "start_time": "00:30:00",
           "end_time": "02:10:00",
           "episode_number": ""
         },
         {
           "show_name": "Cruel War",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/CW.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CW",
           "start_time": "02:10:00",
           "end_time": "03:50:00",
           "episode_number": ""
         },
         {
           "show_name": "Endless Love",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/EL.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=EL",
           "start_time": "03:50:00",
           "end_time": "05:20:00",
           "episode_number": ""
         },
         {
           "show_name": "When Fortune Smiles",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/WFS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=WFS",
           "start_time": "05:20:00",
           "end_time": "06:55:00",
           "episode_number": ""
         },
         {
           "show_name": "Drunken Master",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/DM.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=DM",
           "start_time": "06:55:00",
           "end_time": "08:45:00",
           "episode_number": ""
         },
         {
           "show_name": "Love Is Love",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/LIL.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=LIL",
           "start_time": "08:45:00",
           "end_time": "10:20:00",
           "episode_number": ""
         },
         {
           "show_name": "Hail The Judge",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/HTJ.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=HTJ",
           "start_time": "10:20:00",
           "end_time": "12:10:00",
           "episode_number": ""
         },
         {
           "show_name": "The Grandmaster",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/TG.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TG",
           "start_time": "12:10:00",
           "end_time": "14:25:00",
           "episode_number": ""
         },
         {
           "show_name": "Get In The Dark",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/GITD.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=GITD",
           "start_time": "14:25:00",
           "end_time": "16:05:00",
           "episode_number": ""
         },
         {
           "show_name": "Casino Tycoon",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/CT.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CT",
           "start_time": "16:05:00",
           "end_time": "18:15:00",
           "episode_number": ""
         },
         {
           "show_name": "Challenge Of The Gamesters",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/COTG.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=COTG",
           "start_time": "18:15:00",
           "end_time": "20:00:00",
           "episode_number": ""
         },
         {
           "show_name": "My School Mate, The Barbarian",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/MSMTB.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MSMTB",
           "start_time": "20:00:00",
           "end_time": "21:35:00",
           "episode_number": ""
         },
         {
           "show_name": "Royal Tramp",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/RT.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=RT",
           "start_time": "21:35:00",
           "end_time": "23:25:00",
           "episode_number": ""
         },
         {
           "show_name": "Ip Man",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/celestial-movies/IM.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=IM",
           "start_time": "23:25:00",
           "end_time": "01:15:00",
+          "episode_number": ""
+        }
+      ]
+    },
+    "tomorrow": {
+      "date": "2026-12-02",
+      "programs": [
+        {
+          "show_name": "Ip Man",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=IM",
+          "start_time": "00:00:00",
+          "end_time": "01:15:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "The Case Of Disappearances",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TCOD",
+          "start_time": "01:15:00",
+          "end_time": "02:30:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "The Illegal Immigrant",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TII",
+          "start_time": "02:30:00",
+          "end_time": "04:10:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "The Myth",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TM",
+          "start_time": "04:10:00",
+          "end_time": "06:15:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "The Revenge",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TR",
+          "start_time": "06:15:00",
+          "end_time": "07:45:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Confession Of Pain",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=COP",
+          "start_time": "07:45:00",
+          "end_time": "09:35:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Casino Tycoon 2",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CT2",
+          "start_time": "09:35:00",
+          "end_time": "11:25:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Mr. Vampire",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MV",
+          "start_time": "11:25:00",
+          "end_time": "13:05:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Royal Tramp 2",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=RT2",
+          "start_time": "13:05:00",
+          "end_time": "14:45:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Unbeatable",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=U",
+          "start_time": "14:45:00",
+          "end_time": "16:50:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Law Or Justice",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=LOJ",
+          "start_time": "16:50:00",
+          "end_time": "18:25:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Mother Vs Mother",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MVM",
+          "start_time": "18:25:00",
+          "end_time": "20:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Seoul Raiders",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=SR",
+          "start_time": "20:00:00",
+          "end_time": "21:45:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Seeding Of A Ghost",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=SOAG",
+          "start_time": "21:45:00",
+          "end_time": "23:05:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Mahjong Heroes",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MH",
+          "start_time": "23:05:00",
+          "end_time": "00:40:00",
           "episode_number": ""
         }
       ]

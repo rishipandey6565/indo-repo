@@ -2,425 +2,516 @@
   "channel_name": "CGTN Documentary",
   "schedule": {
     "today": {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "programs": [
         {
-          "show_name": "China's Mega Projects",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CMP.svg",
+          "show_name": "Yiwu's African Dream",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=YAD",
           "start_time": "00:00:00",
-          "end_time": "01:00:00",
-          "episode_number": "S2 E2"
+          "end_time": "00:30:00",
+          "episode_number": "E5"
         },
         {
-          "show_name": "China's Mega Projects",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CMP.svg",
+          "show_name": "Tracing National...",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TN",
+          "start_time": "00:30:00",
+          "end_time": "01:00:00",
+          "episode_number": "E2"
+        },
+        {
+          "show_name": "A Bite Of Dongguan",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ABOD",
           "start_time": "01:00:00",
           "end_time": "02:00:00",
-          "episode_number": "S2 E3"
+          "episode_number": "E3"
         },
         {
-          "show_name": "China's Mega Projects",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CMP.svg",
+          "show_name": "Foreign Entrepreneurs...",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FE",
           "start_time": "02:00:00",
-          "end_time": "03:00:00",
-          "episode_number": "S2 E4"
+          "end_time": "02:30:00",
+          "episode_number": "E7"
         },
         {
-          "show_name": "Mystery Of Qilian Tomb",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/MOQT.svg",
+          "show_name": "Chris And His Chinese Partners",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CAHCP",
+          "start_time": "02:30:00",
+          "end_time": "03:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Aerial China",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=AC",
           "start_time": "03:00:00",
           "end_time": "04:00:00",
-          "episode_number": "E2"
+          "episode_number": "S2 E1"
         },
         {
-          "show_name": "Sowing Grass In Ali",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/SGIA.svg",
+          "show_name": "Records Of Crested Ibis",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ROCI",
           "start_time": "04:00:00",
           "end_time": "04:30:00",
-          "episode_number": ""
+          "episode_number": "E1"
         },
         {
-          "show_name": "The Most Beautiful Land",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/TMBL.svg",
+          "show_name": "Through Thick And Thin",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TTAT",
           "start_time": "04:30:00",
           "end_time": "05:00:00",
-          "episode_number": ""
+          "episode_number": "E1"
         },
         {
-          "show_name": "China's Classics",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CC.svg",
+          "show_name": "The Horse: A Companion...",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=THAC",
           "start_time": "05:00:00",
           "end_time": "06:00:00",
-          "episode_number": "S1 E1"
+          "episode_number": ""
         },
         {
-          "show_name": "Yiwu's African Dream",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/YAD.svg",
+          "show_name": "Along The Silk Road",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ATSR",
           "start_time": "06:00:00",
           "end_time": "06:30:00",
-          "episode_number": "E5"
+          "episode_number": "E1"
         },
         {
-          "show_name": "Tracing National...",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/TN.svg",
+          "show_name": "Beneath The Sails",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=BTS",
           "start_time": "06:30:00",
           "end_time": "07:00:00",
-          "episode_number": "E2"
+          "episode_number": "E1"
         },
         {
-          "show_name": "A Bite Of Dongguan",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/ABOD.svg",
+          "show_name": "Gourmets Alive S2",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=GAS",
           "start_time": "07:00:00",
           "end_time": "08:00:00",
-          "episode_number": "E3"
+          "episode_number": ""
         },
         {
-          "show_name": "Foreign Entrepreneurs...",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/FE.svg",
+          "show_name": "Xizang Rhapsody",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=XR",
           "start_time": "08:00:00",
           "end_time": "08:30:00",
-          "episode_number": "E7"
+          "episode_number": "E1"
         },
         {
-          "show_name": "Chris And His Chinese Partners",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CAHCP.svg",
+          "show_name": "New Stories Of Zhejiang",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=NSOZ",
           "start_time": "08:30:00",
           "end_time": "09:00:00",
-          "episode_number": ""
+          "episode_number": "E1"
         },
         {
-          "show_name": "Mystery Of Qilian Tomb",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/MOQT.svg",
+          "show_name": "Aerial China",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=AC",
           "start_time": "09:00:00",
           "end_time": "10:00:00",
-          "episode_number": "E2"
+          "episode_number": "S2 E1"
         },
         {
-          "show_name": "Sowing Grass In Ali",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/SGIA.svg",
+          "show_name": "Records Of Crested Ibis",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ROCI",
           "start_time": "10:00:00",
           "end_time": "10:30:00",
-          "episode_number": ""
+          "episode_number": "E1"
         },
         {
-          "show_name": "The Most Beautiful Land",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/TMBL.svg",
+          "show_name": "Through Thick And Thin",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TTAT",
           "start_time": "10:30:00",
           "end_time": "11:00:00",
-          "episode_number": ""
+          "episode_number": "E1"
         },
         {
-          "show_name": "China's Classics",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CC.svg",
+          "show_name": "The Horse: A Companion...",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=THAC",
           "start_time": "11:00:00",
           "end_time": "12:00:00",
-          "episode_number": "S1 E1"
+          "episode_number": ""
         },
         {
-          "show_name": "Yiwu's African Dream",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/YAD.svg",
+          "show_name": "Along The Silk Road",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ATSR",
           "start_time": "12:00:00",
           "end_time": "12:30:00",
-          "episode_number": "E5"
+          "episode_number": "E1"
         },
         {
-          "show_name": "Tracing National...",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/TN.svg",
+          "show_name": "Beneath The Sails",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=BTS",
           "start_time": "12:30:00",
           "end_time": "13:00:00",
-          "episode_number": "E2"
+          "episode_number": "E1"
         },
         {
-          "show_name": "A Bite Of Dongguan",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/ABOD.svg",
+          "show_name": "Gourmets Alive S2",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=GAS",
           "start_time": "13:00:00",
           "end_time": "14:00:00",
-          "episode_number": "E3"
+          "episode_number": ""
         },
         {
-          "show_name": "Foreign Entrepreneurs...",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/FE.svg",
+          "show_name": "Xizang Rhapsody",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=XR",
           "start_time": "14:00:00",
           "end_time": "14:30:00",
-          "episode_number": "E7"
+          "episode_number": "E1"
         },
         {
-          "show_name": "Chris And His Chinese Partners",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CAHCP.svg",
+          "show_name": "New Stories Of Zhejiang",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=NSOZ",
           "start_time": "14:30:00",
           "end_time": "15:00:00",
-          "episode_number": ""
+          "episode_number": "E1"
         },
         {
-          "show_name": "Mystery Of Qilian Tomb",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/MOQT.svg",
+          "show_name": "Aerial China",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=AC",
           "start_time": "15:00:00",
           "end_time": "16:00:00",
-          "episode_number": "E2"
+          "episode_number": "S2 E1"
         },
         {
-          "show_name": "Sowing Grass In Ali",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/SGIA.svg",
+          "show_name": "Records Of Crested Ibis",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ROCI",
           "start_time": "16:00:00",
           "end_time": "16:30:00",
-          "episode_number": ""
+          "episode_number": "E1"
         },
         {
-          "show_name": "The Most Beautiful Land",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/TMBL.svg",
+          "show_name": "Through Thick And Thin",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TTAT",
           "start_time": "16:30:00",
           "end_time": "17:00:00",
-          "episode_number": ""
+          "episode_number": "E1"
         },
         {
-          "show_name": "China's Classics",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CC.svg",
+          "show_name": "The Horse: A Companion...",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=THAC",
           "start_time": "17:00:00",
           "end_time": "18:00:00",
-          "episode_number": "S1 E1"
+          "episode_number": ""
         },
         {
-          "show_name": "Yiwu's African Dream",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/YAD.svg",
+          "show_name": "Along The Silk Road",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ATSR",
           "start_time": "18:00:00",
           "end_time": "18:30:00",
-          "episode_number": "E5"
+          "episode_number": "E1"
         },
         {
-          "show_name": "Tracing National...",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/TN.svg",
+          "show_name": "Beneath The Sails",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=BTS",
           "start_time": "18:30:00",
           "end_time": "19:00:00",
-          "episode_number": "E2"
+          "episode_number": "E1"
         },
         {
-          "show_name": "A Bite Of Dongguan",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/ABOD.svg",
+          "show_name": "Gourmets Alive S2",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=GAS",
           "start_time": "19:00:00",
           "end_time": "20:00:00",
-          "episode_number": "E3"
+          "episode_number": ""
         },
         {
-          "show_name": "Foreign Entrepreneurs...",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/FE.svg",
+          "show_name": "Xizang Rhapsody",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=XR",
           "start_time": "20:00:00",
           "end_time": "20:30:00",
-          "episode_number": "E7"
+          "episode_number": "E1"
         },
         {
-          "show_name": "Chris And His Chinese Partners",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CAHCP.svg",
+          "show_name": "New Stories Of Zhejiang",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=NSOZ",
           "start_time": "20:30:00",
           "end_time": "21:00:00",
-          "episode_number": ""
+          "episode_number": "E1"
         },
         {
-          "show_name": "Mystery Of Qilian Tomb",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/MOQT.svg",
+          "show_name": "Aerial China",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=AC",
           "start_time": "21:00:00",
           "end_time": "22:00:00",
-          "episode_number": "E2"
+          "episode_number": "S2 E1"
         },
         {
-          "show_name": "Sowing Grass In Ali",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/SGIA.svg",
+          "show_name": "Records Of Crested Ibis",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ROCI",
           "start_time": "22:00:00",
           "end_time": "22:30:00",
-          "episode_number": ""
+          "episode_number": "E1"
         },
         {
-          "show_name": "The Most Beautiful Land",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/TMBL.svg",
+          "show_name": "Through Thick And Thin",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TTAT",
           "start_time": "22:30:00",
+          "end_time": "23:00:00",
+          "episode_number": "E1"
+        },
+        {
+          "show_name": "The Horse: A Companion...",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=THAC",
+          "start_time": "23:00:00",
           "end_time": "00:00:00",
           "episode_number": ""
         }
       ]
     },
     "tomorrow": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "programs": [
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Along The Silk Road",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ATSR",
           "start_time": "00:00:00",
           "end_time": "00:30:00",
-          "episode_number": ""
+          "episode_number": "E1"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Beneath The Sails",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=BTS",
           "start_time": "00:30:00",
           "end_time": "01:00:00",
-          "episode_number": ""
+          "episode_number": "E1"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Gourmets Alive S2",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=GAS",
           "start_time": "01:00:00",
           "end_time": "02:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Xizang Rhapsody",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=XR",
           "start_time": "02:00:00",
           "end_time": "02:30:00",
-          "episode_number": ""
+          "episode_number": "E1"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "New Stories Of Zhejiang",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=NSOZ",
           "start_time": "02:30:00",
           "end_time": "03:00:00",
-          "episode_number": ""
+          "episode_number": "E1"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Aerial China",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=AC",
           "start_time": "03:00:00",
           "end_time": "04:00:00",
-          "episode_number": ""
+          "episode_number": "S2 E2"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Records Of Crested Ibis",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ROCI",
           "start_time": "04:00:00",
-          "end_time": "05:00:00",
-          "episode_number": ""
+          "end_time": "04:30:00",
+          "episode_number": "E2"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Through Thick And Thin",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TTAT",
+          "start_time": "04:30:00",
+          "end_time": "05:00:00",
+          "episode_number": "E2"
+        },
+        {
+          "show_name": "The New Yimeng",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TNY",
           "start_time": "05:00:00",
           "end_time": "06:00:00",
-          "episode_number": ""
+          "episode_number": "E1"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Along The Silk Road",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ATSR",
           "start_time": "06:00:00",
-          "end_time": "07:00:00",
-          "episode_number": ""
+          "end_time": "06:30:00",
+          "episode_number": "E2"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Beneath The Sails",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=BTS",
+          "start_time": "06:30:00",
+          "end_time": "07:00:00",
+          "episode_number": "E2"
+        },
+        {
+          "show_name": "Gourmets Alive S2",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=GAS",
           "start_time": "07:00:00",
           "end_time": "08:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Xizang Rhapsody",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=XR",
           "start_time": "08:00:00",
-          "end_time": "09:00:00",
-          "episode_number": ""
+          "end_time": "08:30:00",
+          "episode_number": "E2"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "New Stories Of Zhejiang",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=NSOZ",
+          "start_time": "08:30:00",
+          "end_time": "09:00:00",
+          "episode_number": "E2"
+        },
+        {
+          "show_name": "Aerial China",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=AC",
           "start_time": "09:00:00",
           "end_time": "10:00:00",
-          "episode_number": ""
+          "episode_number": "S2 E2"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Records Of Crested Ibis",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ROCI",
           "start_time": "10:00:00",
-          "end_time": "11:00:00",
-          "episode_number": ""
+          "end_time": "10:30:00",
+          "episode_number": "E2"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Through Thick And Thin",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TTAT",
+          "start_time": "10:30:00",
+          "end_time": "11:00:00",
+          "episode_number": "E2"
+        },
+        {
+          "show_name": "The New Yimeng",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TNY",
           "start_time": "11:00:00",
           "end_time": "12:00:00",
-          "episode_number": ""
+          "episode_number": "E1"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Along The Silk Road",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ATSR",
           "start_time": "12:00:00",
-          "end_time": "13:00:00",
-          "episode_number": ""
+          "end_time": "12:30:00",
+          "episode_number": "E2"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Beneath The Sails",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=BTS",
+          "start_time": "12:30:00",
+          "end_time": "13:00:00",
+          "episode_number": "E2"
+        },
+        {
+          "show_name": "Gourmets Alive S2",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=GAS",
           "start_time": "13:00:00",
           "end_time": "14:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Xizang Rhapsody",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=XR",
           "start_time": "14:00:00",
-          "end_time": "15:00:00",
-          "episode_number": ""
+          "end_time": "14:30:00",
+          "episode_number": "E2"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "New Stories Of Zhejiang",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=NSOZ",
+          "start_time": "14:30:00",
+          "end_time": "15:00:00",
+          "episode_number": "E2"
+        },
+        {
+          "show_name": "Aerial China",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=AC",
           "start_time": "15:00:00",
           "end_time": "16:00:00",
-          "episode_number": ""
+          "episode_number": "S2 E2"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Records Of Crested Ibis",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ROCI",
           "start_time": "16:00:00",
-          "end_time": "17:00:00",
-          "episode_number": ""
+          "end_time": "16:30:00",
+          "episode_number": "E2"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Through Thick And Thin",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TTAT",
+          "start_time": "16:30:00",
+          "end_time": "17:00:00",
+          "episode_number": "E2"
+        },
+        {
+          "show_name": "The New Yimeng",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TNY",
           "start_time": "17:00:00",
           "end_time": "18:00:00",
-          "episode_number": ""
+          "episode_number": "E1"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Along The Silk Road",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ATSR",
           "start_time": "18:00:00",
-          "end_time": "19:00:00",
-          "episode_number": ""
+          "end_time": "18:30:00",
+          "episode_number": "E2"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Beneath The Sails",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=BTS",
+          "start_time": "18:30:00",
+          "end_time": "19:00:00",
+          "episode_number": "E2"
+        },
+        {
+          "show_name": "Gourmets Alive S2",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=GAS",
           "start_time": "19:00:00",
           "end_time": "20:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Xizang Rhapsody",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=XR",
           "start_time": "20:00:00",
-          "end_time": "21:00:00",
-          "episode_number": ""
+          "end_time": "20:30:00",
+          "episode_number": "E2"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "New Stories Of Zhejiang",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=NSOZ",
+          "start_time": "20:30:00",
+          "end_time": "21:00:00",
+          "episode_number": "E2"
+        },
+        {
+          "show_name": "Aerial China",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=AC",
           "start_time": "21:00:00",
           "end_time": "22:00:00",
-          "episode_number": ""
+          "episode_number": "S2 E2"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Records Of Crested Ibis",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ROCI",
           "start_time": "22:00:00",
-          "end_time": "23:00:00",
-          "episode_number": ""
+          "end_time": "22:30:00",
+          "episode_number": "E2"
         },
         {
-          "show_name": "CGTN Documentary",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cgtn-documentary/CD.svg",
+          "show_name": "Through Thick And Thin",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TTAT",
+          "start_time": "22:30:00",
+          "end_time": "23:00:00",
+          "episode_number": "E2"
+        },
+        {
+          "show_name": "The New Yimeng",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TNY",
           "start_time": "23:00:00",
           "end_time": "00:00:00",
-          "episode_number": ""
+          "episode_number": "E1"
         }
       ]
     }

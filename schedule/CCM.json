@@ -2,221 +2,214 @@
   "channel_name": "CCM",
   "schedule": {
     "today": {
-      "date": "2026-11-30",
-      "programs": [
-        {
-          "show_name": "The Younger Generation",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/TYG.svg",
-          "start_time": "00:00:00",
-          "end_time": "00:50:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "The Silent Swordsman",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/TSS.svg",
-          "start_time": "00:50:00",
-          "end_time": "02:35:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "My Dream Boat",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/MDB.svg",
-          "start_time": "02:35:00",
-          "end_time": "04:50:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Marco Polo",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/MP.svg",
-          "start_time": "04:50:00",
-          "end_time": "06:45:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "The Web Of Death",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/TWOD.svg",
-          "start_time": "06:45:00",
-          "end_time": "08:20:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Tales Of Larceny",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/TOL.svg",
-          "start_time": "08:20:00",
-          "end_time": "09:45:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "One Way Only",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/OWO.svg",
-          "start_time": "09:45:00",
-          "end_time": "11:30:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "The Enchanting Ghost",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/TEG.svg",
-          "start_time": "11:30:00",
-          "end_time": "13:00:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Tales Of A Eunuch",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/TOAE.svg",
-          "start_time": "13:00:00",
-          "end_time": "14:40:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Diau Charn",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/DC.svg",
-          "start_time": "14:40:00",
-          "end_time": "16:20:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Buddha's Palm",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/BP.svg",
-          "start_time": "16:20:00",
-          "end_time": "18:00:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "The Blue And The Black Part 2",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/TBATB.svg",
-          "start_time": "18:00:00",
-          "end_time": "20:00:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Lady Of Steel",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/LOS.svg",
-          "start_time": "20:00:00",
-          "end_time": "21:35:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Big Times For Crazy Bumpkins",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/BTFCB.svg",
-          "start_time": "21:35:00",
-          "end_time": "23:20:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "The Shadow Whip",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/TSW.svg",
-          "start_time": "23:20:00",
-          "end_time": "00:50:00",
-          "episode_number": ""
-        }
-      ]
-    },
-    "tomorrow": {
       "date": "2026-12-01",
       "programs": [
         {
-          "show_name": "The Shadow Whip",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/TSW.svg",
-          "start_time": "00:00:00",
-          "end_time": "00:50:00",
-          "episode_number": ""
-        },
-        {
           "show_name": "Young Lovers",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/YL.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=YL",
           "start_time": "00:50:00",
           "end_time": "02:40:00",
           "episode_number": ""
         },
         {
           "show_name": "Village Of Tigers",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/VOT.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=VOT",
           "start_time": "02:40:00",
           "end_time": "04:10:00",
           "episode_number": ""
         },
         {
           "show_name": "Emperor Chien Lung & Beauty",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/ECL.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ECL&B",
           "start_time": "04:10:00",
           "end_time": "06:00:00",
           "episode_number": ""
         },
         {
           "show_name": "The Rescue",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/TR.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TR",
           "start_time": "06:00:00",
           "end_time": "07:30:00",
           "episode_number": ""
         },
         {
           "show_name": "Voyage Of Emperor Chien Lung",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/VOECL.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=VOECL",
           "start_time": "07:30:00",
           "end_time": "09:15:00",
           "episode_number": ""
         },
         {
           "show_name": "Return Of Reincarnated...",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/ROR.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ROR",
           "start_time": "09:15:00",
           "end_time": "10:55:00",
           "episode_number": ""
         },
         {
           "show_name": "The Kingdom And The Beauty",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/TKATB.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TKATB",
           "start_time": "10:55:00",
           "end_time": "12:40:00",
           "episode_number": ""
         },
         {
           "show_name": "The Golden Sword",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/TGS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TGS",
           "start_time": "12:40:00",
           "end_time": "14:30:00",
           "episode_number": ""
         },
         {
           "show_name": "Hong Kong 73",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/HK7.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=HK7",
           "start_time": "14:30:00",
           "end_time": "16:15:00",
           "episode_number": ""
         },
         {
           "show_name": "The Assassin",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/TA.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TA",
           "start_time": "16:15:00",
           "end_time": "18:15:00",
           "episode_number": ""
         },
         {
           "show_name": "Inside The Forbidden City",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/ITFC.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ITFC",
           "start_time": "18:15:00",
           "end_time": "20:00:00",
           "episode_number": ""
         },
         {
           "show_name": "Little Hero",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/LH.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=LH",
           "start_time": "20:00:00",
           "end_time": "21:50:00",
           "episode_number": ""
         },
         {
           "show_name": "The Twin Bracelets",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/TTB.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TTB",
           "start_time": "21:50:00",
           "end_time": "23:30:00",
           "episode_number": ""
         },
         {
           "show_name": "Duel For Gold",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/ccm/DFG.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=DFG",
           "start_time": "23:30:00",
           "end_time": "01:10:00",
+          "episode_number": ""
+        }
+      ]
+    },
+    "tomorrow": {
+      "date": "2026-12-02",
+      "programs": [
+        {
+          "show_name": "Duel For Gold",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=DFG",
+          "start_time": "00:00:00",
+          "end_time": "01:10:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "The Magnificent Concubine",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TMC",
+          "start_time": "01:10:00",
+          "end_time": "02:30:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Magnificent Wanderers",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MW",
+          "start_time": "02:30:00",
+          "end_time": "04:15:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "The Crimson Charm",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TCC",
+          "start_time": "04:15:00",
+          "end_time": "06:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "The Magic Blade",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TMB",
+          "start_time": "06:00:00",
+          "end_time": "07:45:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Asia-Pol",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=A",
+          "start_time": "07:45:00",
+          "end_time": "09:25:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "The Swordmates",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TS",
+          "start_time": "09:25:00",
+          "end_time": "10:50:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Human Lanterns",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=HL",
+          "start_time": "10:50:00",
+          "end_time": "12:30:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Love Without End",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=LWE",
+          "start_time": "12:30:00",
+          "end_time": "14:30:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "The Warlord",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TW",
+          "start_time": "14:30:00",
+          "end_time": "16:10:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Men From The Monastery",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MFTM",
+          "start_time": "16:10:00",
+          "end_time": "17:50:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "The Bride Napping",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TBN",
+          "start_time": "17:50:00",
+          "end_time": "20:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Long Road To Gallantry",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=LRTG",
+          "start_time": "20:00:00",
+          "end_time": "21:40:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Legend Of The Bat",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=LOTB",
+          "start_time": "21:40:00",
+          "end_time": "23:30:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Black Magic",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=BM",
+          "start_time": "23:30:00",
+          "end_time": "01:05:00",
           "episode_number": ""
         }
       ]
