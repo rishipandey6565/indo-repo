@@ -2,179 +2,200 @@
   "channel_name": "Fight Sports",
   "schedule": {
     "today": {
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "programs": [
         {
-          "show_name": "Mega Fights",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/MF.svg",
+          "show_name": "WCCB: Malajika Vs Mama",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=WMVM",
           "start_time": "00:00:00",
-          "end_time": "02:30:00",
-          "episode_number": "S1 E8"
+          "end_time": "02:00:00",
+          "episode_number": ""
         },
         {
-          "show_name": "XMA",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/X.svg",
-          "start_time": "02:30:00",
+          "show_name": "Judo For The World",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=JFTW",
+          "start_time": "02:00:00",
           "end_time": "03:00:00",
-          "episode_number": "S1 E2"
+          "episode_number": "S1 E9"
         },
         {
-          "show_name": "Knockouts!: Floyd Vs Marquez",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/KFVM.svg",
+          "show_name": "Knockouts!: Alvarez Vs Mosley",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=KAVM",
           "start_time": "03:00:00",
           "end_time": "03:30:00",
           "episode_number": ""
         },
         {
           "show_name": "FS Grand Sumo",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/FGS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FGS",
           "start_time": "03:30:00",
           "end_time": "04:00:00",
-          "episode_number": "S14 E1"
+          "episode_number": "S14 E3"
         },
         {
-          "show_name": "WCK: Vergara Vs Thai Ngan Le",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/WVVTN.svg",
+          "show_name": "Wide World Of Fights",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=WWOF",
           "start_time": "04:00:00",
-          "end_time": "05:00:00",
-          "episode_number": ""
+          "end_time": "04:30:00",
+          "episode_number": "S3 E36"
         },
         {
-          "show_name": "FS MMA: Eskiev Vs Ruchala",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/FMEVR.svg",
+          "show_name": "MMA 30",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=M3",
+          "start_time": "04:30:00",
+          "end_time": "05:00:00",
+          "episode_number": "S1 E7"
+        },
+        {
+          "show_name": "FS MMA: Prangley Vs Vitale",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FMPVV",
           "start_time": "05:00:00",
           "end_time": "06:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "Mega Fights",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/MF.svg",
+          "show_name": "WCCB: Malajika Vs Mama",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=WMVM",
           "start_time": "06:00:00",
-          "end_time": "08:30:00",
-          "episode_number": "S1 E8"
+          "end_time": "08:00:00",
+          "episode_number": ""
         },
         {
-          "show_name": "XMA",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/X.svg",
-          "start_time": "08:30:00",
+          "show_name": "Judo For The World",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=JFTW",
+          "start_time": "08:00:00",
           "end_time": "09:00:00",
-          "episode_number": "S1 E2"
+          "episode_number": "S1 E9"
         },
         {
-          "show_name": "Knockouts!: Floyd Vs Marquez",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/KFVM.svg",
+          "show_name": "Knockouts!: Alvarez Vs Mosley",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=KAVM",
           "start_time": "09:00:00",
           "end_time": "09:30:00",
           "episode_number": ""
         },
         {
           "show_name": "FS Grand Sumo",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/FGS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FGS",
           "start_time": "09:30:00",
           "end_time": "10:00:00",
-          "episode_number": "S14 E1"
+          "episode_number": "S14 E3"
         },
         {
-          "show_name": "WCK: Vergara Vs Thai Ngan Le",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/WVVTN.svg",
+          "show_name": "Wide World Of Fights",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=WWOF",
           "start_time": "10:00:00",
-          "end_time": "11:00:00",
-          "episode_number": ""
+          "end_time": "10:30:00",
+          "episode_number": "S3 E36"
         },
         {
-          "show_name": "FS MMA: Eskiev Vs Ruchala",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/FMEVR.svg",
+          "show_name": "MMA 30",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=M3",
+          "start_time": "10:30:00",
+          "end_time": "11:00:00",
+          "episode_number": "S1 E7"
+        },
+        {
+          "show_name": "FS MMA: Prangley Vs Vitale",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FMPVV",
           "start_time": "11:00:00",
           "end_time": "12:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "Mega Fights",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/MF.svg",
+          "show_name": "WCCB: Malajika Vs Mama",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=WMVM",
           "start_time": "12:00:00",
-          "end_time": "14:30:00",
-          "episode_number": "S1 E8"
+          "end_time": "14:00:00",
+          "episode_number": ""
         },
         {
-          "show_name": "XMA",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/X.svg",
-          "start_time": "14:30:00",
+          "show_name": "Judo For The World",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=JFTW",
+          "start_time": "14:00:00",
           "end_time": "15:00:00",
-          "episode_number": "S1 E2"
+          "episode_number": "S1 E9"
         },
         {
-          "show_name": "Knockouts!: Floyd Vs Marquez",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/KFVM.svg",
+          "show_name": "Knockouts!: Alvarez Vs Mosley",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=KAVM",
           "start_time": "15:00:00",
           "end_time": "15:30:00",
           "episode_number": ""
         },
         {
           "show_name": "FS Grand Sumo",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/FGS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FGS",
           "start_time": "15:30:00",
           "end_time": "16:00:00",
-          "episode_number": "S14 E1"
+          "episode_number": "S14 E3"
         },
         {
-          "show_name": "WCK: Vergara Vs Thai Ngan Le",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/WVVTN.svg",
+          "show_name": "Wide World Of Fights",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=WWOF",
           "start_time": "16:00:00",
-          "end_time": "17:00:00",
-          "episode_number": ""
+          "end_time": "16:30:00",
+          "episode_number": "S3 E36"
         },
         {
-          "show_name": "FS MMA: Eskiev Vs Ruchala",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/FMEVR.svg",
+          "show_name": "MMA 30",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=M3",
+          "start_time": "16:30:00",
+          "end_time": "17:00:00",
+          "episode_number": "S1 E7"
+        },
+        {
+          "show_name": "FS MMA: Prangley Vs Vitale",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FMPVV",
           "start_time": "17:00:00",
           "end_time": "18:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "WCCB: Spence Vs Tszyu",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/WSVT.svg",
+          "show_name": "WCCB: Bailey Vs Bermudez",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=WBVB",
           "start_time": "18:00:00",
           "end_time": "20:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "American Ninja...",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/AN.svg",
+          "show_name": "Fight Quest",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FQ",
           "start_time": "20:00:00",
           "end_time": "21:00:00",
-          "episode_number": "S6 E3"
+          "episode_number": "S1 E10"
         },
         {
-          "show_name": "Knockouts!: Broner Vs Rodriguez",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/KBVR.svg",
+          "show_name": "Knockouts!: Mosley Vs Mayorga",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=KMVM",
           "start_time": "21:00:00",
           "end_time": "21:30:00",
           "episode_number": ""
         },
         {
           "show_name": "FS Grand Sumo",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/FGS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FGS",
           "start_time": "21:30:00",
           "end_time": "22:00:00",
-          "episode_number": "S14 E2"
+          "episode_number": "S14 E4"
         },
         {
-          "show_name": "Wide World Of Fights",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/WWOF.svg",
+          "show_name": "Macho: Hector Camacho",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MHC",
           "start_time": "22:00:00",
           "end_time": "22:30:00",
-          "episode_number": "S3 E37"
+          "episode_number": "E1"
         },
         {
-          "show_name": "MMA 30",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/M3.svg",
+          "show_name": "TNF: Camacho Vs Todd",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TCVT",
           "start_time": "22:30:00",
           "end_time": "23:00:00",
-          "episode_number": "S1 E6"
+          "episode_number": ""
         },
         {
-          "show_name": "FS MMA: Thompson Vs Weir",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/FMTVW.svg",
+          "show_name": "FS MMA: Santiago Vs Prangley",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FMSVP",
           "start_time": "23:00:00",
           "end_time": "00:00:00",
           "episode_number": ""
@@ -182,200 +203,200 @@
       ]
     },
     "tomorrow": {
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "programs": [
         {
-          "show_name": "WCCB: Spence Vs Tszyu",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/WSVT.svg",
+          "show_name": "WCCB: Bailey Vs Bermudez",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=WBVB",
           "start_time": "00:00:00",
           "end_time": "02:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "American Ninja...",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/AN.svg",
+          "show_name": "Fight Quest",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FQ",
           "start_time": "02:00:00",
           "end_time": "03:00:00",
-          "episode_number": "S6 E3"
+          "episode_number": "S1 E10"
         },
         {
-          "show_name": "Knockouts!: Broner Vs Rodriguez",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/KBVR.svg",
+          "show_name": "Knockouts!: Mosley Vs Mayorga",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=KMVM",
           "start_time": "03:00:00",
           "end_time": "03:30:00",
           "episode_number": ""
         },
         {
           "show_name": "FS Grand Sumo",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/FGS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FGS",
           "start_time": "03:30:00",
           "end_time": "04:00:00",
-          "episode_number": "S14 E2"
+          "episode_number": "S14 E4"
         },
         {
-          "show_name": "Wide World Of Fights",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/WWOF.svg",
+          "show_name": "Macho: Hector Camacho",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MHC",
           "start_time": "04:00:00",
           "end_time": "04:30:00",
-          "episode_number": "S3 E37"
+          "episode_number": "E1"
         },
         {
-          "show_name": "MMA 30",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/M3.svg",
+          "show_name": "TNF: Camacho Vs Todd",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TCVT",
           "start_time": "04:30:00",
           "end_time": "05:00:00",
-          "episode_number": "S1 E6"
+          "episode_number": ""
         },
         {
-          "show_name": "FS MMA: Thompson Vs Weir",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/FMTVW.svg",
+          "show_name": "FS MMA: Santiago Vs Prangley",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FMSVP",
           "start_time": "05:00:00",
           "end_time": "06:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "WCCB: Spence Vs Tszyu",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/WSVT.svg",
+          "show_name": "WCCB: Bailey Vs Bermudez",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=WBVB",
           "start_time": "06:00:00",
           "end_time": "08:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "American Ninja...",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/AN.svg",
+          "show_name": "Fight Quest",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FQ",
           "start_time": "08:00:00",
           "end_time": "09:00:00",
-          "episode_number": "S6 E3"
+          "episode_number": "S1 E10"
         },
         {
-          "show_name": "Knockouts!: Broner Vs Rodriguez",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/KBVR.svg",
+          "show_name": "Knockouts!: Mosley Vs Mayorga",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=KMVM",
           "start_time": "09:00:00",
           "end_time": "09:30:00",
           "episode_number": ""
         },
         {
           "show_name": "FS Grand Sumo",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/FGS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FGS",
           "start_time": "09:30:00",
           "end_time": "10:00:00",
-          "episode_number": "S14 E2"
+          "episode_number": "S14 E4"
         },
         {
-          "show_name": "Wide World Of Fights",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/WWOF.svg",
+          "show_name": "Macho: Hector Camacho",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MHC",
           "start_time": "10:00:00",
           "end_time": "10:30:00",
-          "episode_number": "S3 E37"
+          "episode_number": "E1"
         },
         {
-          "show_name": "MMA 30",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/M3.svg",
+          "show_name": "TNF: Camacho Vs Todd",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TCVT",
           "start_time": "10:30:00",
           "end_time": "11:00:00",
-          "episode_number": "S1 E6"
+          "episode_number": ""
         },
         {
-          "show_name": "FS MMA: Thompson Vs Weir",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/FMTVW.svg",
+          "show_name": "FS MMA: Santiago Vs Prangley",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FMSVP",
           "start_time": "11:00:00",
           "end_time": "12:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "WCCB: Spence Vs Tszyu",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/WSVT.svg",
+          "show_name": "WCCB: Bailey Vs Bermudez",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=WBVB",
           "start_time": "12:00:00",
           "end_time": "14:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "American Ninja...",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/AN.svg",
+          "show_name": "Fight Quest",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FQ",
           "start_time": "14:00:00",
           "end_time": "15:00:00",
-          "episode_number": "S6 E3"
+          "episode_number": "S1 E10"
         },
         {
-          "show_name": "Knockouts!: Broner Vs Rodriguez",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/KBVR.svg",
+          "show_name": "Knockouts!: Mosley Vs Mayorga",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=KMVM",
           "start_time": "15:00:00",
           "end_time": "15:30:00",
           "episode_number": ""
         },
         {
           "show_name": "FS Grand Sumo",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/FGS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FGS",
           "start_time": "15:30:00",
           "end_time": "16:00:00",
-          "episode_number": "S14 E2"
+          "episode_number": "S14 E4"
         },
         {
-          "show_name": "Wide World Of Fights",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/WWOF.svg",
+          "show_name": "Macho: Hector Camacho",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MHC",
           "start_time": "16:00:00",
           "end_time": "16:30:00",
-          "episode_number": "S3 E37"
+          "episode_number": "E1"
         },
         {
-          "show_name": "MMA 30",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/M3.svg",
+          "show_name": "TNF: Camacho Vs Todd",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TCVT",
           "start_time": "16:30:00",
           "end_time": "17:00:00",
-          "episode_number": "S1 E6"
+          "episode_number": ""
         },
         {
-          "show_name": "FS MMA: Thompson Vs Weir",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/FMTVW.svg",
+          "show_name": "FS MMA: Santiago Vs Prangley",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FMSVP",
           "start_time": "17:00:00",
           "end_time": "18:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "WCCB: Malajika Vs Mama",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/WMVM.svg",
+          "show_name": "WCCB: Benavidez Vs Morrell",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=WBVM",
           "start_time": "18:00:00",
-          "end_time": "20:00:00",
+          "end_time": "19:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "Judo For The World",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/JFTW.svg",
-          "start_time": "20:00:00",
+          "show_name": "Greatest Classics",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=GC",
+          "start_time": "19:00:00",
           "end_time": "21:00:00",
-          "episode_number": "S1 E9"
+          "episode_number": "S1 E49"
         },
         {
-          "show_name": "Knockouts!: Alvarez Vs Mosley",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/KAVM.svg",
+          "show_name": "Knockouts!: Peterson Vs Khan",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=KPVK",
           "start_time": "21:00:00",
           "end_time": "21:30:00",
           "episode_number": ""
         },
         {
           "show_name": "FS Grand Sumo",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/FGS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FGS",
           "start_time": "21:30:00",
           "end_time": "22:00:00",
-          "episode_number": "S14 E3"
+          "episode_number": "S14 E5"
         },
         {
-          "show_name": "Wide World Of Fights",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/WWOF.svg",
+          "show_name": "Macho: Hector Camacho",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MHC",
           "start_time": "22:00:00",
           "end_time": "22:30:00",
-          "episode_number": "S3 E36"
+          "episode_number": "E2"
         },
         {
-          "show_name": "MMA 30",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/M3.svg",
+          "show_name": "TNF: Camacho Vs Maysonet",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TCVM",
           "start_time": "22:30:00",
           "end_time": "23:00:00",
-          "episode_number": "S1 E7"
+          "episode_number": ""
         },
         {
-          "show_name": "FS MMA: Prangley Vs Vitale",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/fight-sports/FMPVV.svg",
+          "show_name": "FS MMA: Mariusz Vs Szpilka",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=FMMVS",
           "start_time": "23:00:00",
           "end_time": "00:00:00",
           "episode_number": ""
