@@ -2,109 +2,130 @@
   "channel_name": "SCTV",
   "schedule": {
     "today": {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "programs": [
         {
-          "show_name": "Gadis Desa Cantiknya...",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/GDC.svg",
+          "show_name": "Jodoh Ditukar Di Luar Nalar",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=JDDLN",
           "start_time": "00:00:00",
           "end_time": "00:30:00",
           "episode_number": ""
         },
         {
-          "show_name": "Cinta Bersemi Di Kandang...",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/CBDK.svg",
+          "show_name": "Model Cantik Juragan Itik",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MCJI",
           "start_time": "00:30:00",
-          "end_time": "01:30:00",
+          "end_time": "01:45:00",
           "episode_number": ""
         },
         {
-          "show_name": "Sinema Malam",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/SM.svg",
-          "start_time": "01:30:00",
+          "show_name": "Janji Si Cantik",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=JSC",
+          "start_time": "01:45:00",
           "end_time": "03:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "Pacar Baru Ternyata Pacar Kakak",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/PBTPK.svg",
+          "show_name": "Cinta Sepanas Mie Godok",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CSMG",
           "start_time": "03:00:00",
+          "end_time": "04:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Barakallah",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=B",
+          "start_time": "04:00:00",
+          "end_time": "04:30:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Buser",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=B",
+          "start_time": "04:30:00",
           "end_time": "05:00:00",
           "episode_number": ""
         },
         {
           "show_name": "Liputan 6 Pagi (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/L6P.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=L6P(",
           "start_time": "05:00:00",
           "end_time": "06:00:00",
           "episode_number": ""
         },
         {
           "show_name": "Halo Selebriti",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/HS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=HS",
           "start_time": "06:00:00",
           "end_time": "07:00:00",
           "episode_number": ""
         },
         {
           "show_name": "Pop Up!",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/PU.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=PU",
           "start_time": "07:00:00",
           "end_time": "08:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "CEO Of Cewek Jagoan Komplek",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/COCJK.svg",
+          "show_name": "Bidadari Gen Z Premium",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=BGZP",
           "start_time": "08:00:00",
           "end_time": "10:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "SCTV FTV Pagi",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/SFP.svg",
+          "show_name": "Bapernya Cwk Pisang Coklat",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=BCPC",
           "start_time": "10:00:00",
           "end_time": "12:00:00",
           "episode_number": ""
         },
         {
           "show_name": "Liputan 6 Siang (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/L6S.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=L6S(",
           "start_time": "12:00:00",
           "end_time": "12:30:00",
           "episode_number": ""
         },
         {
           "show_name": "Samudra Cinta",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/SC.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=SC",
           "start_time": "12:30:00",
+          "end_time": "14:15:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Karnaval SCTV (L)",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=KS(",
+          "start_time": "14:15:00",
           "end_time": "17:15:00",
           "episode_number": ""
         },
         {
           "show_name": "Cinta Seluas Samudra",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/CSS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CSS",
           "start_time": "17:15:00",
           "end_time": "19:30:00",
           "episode_number": ""
         },
         {
           "show_name": "Wajah Cinta Yang Lain",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/WCYL.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=WCYL",
           "start_time": "19:30:00",
           "end_time": "21:15:00",
           "episode_number": ""
         },
         {
           "show_name": "Kesetiaan",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/K.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=K",
           "start_time": "21:15:00",
           "end_time": "23:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "Jodoh Ditukar Di Luar Nalar",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/JDDLN.svg",
+          "show_name": "Bolak-Balik Belok Mondar-Mandir",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=BBM",
           "start_time": "23:00:00",
           "end_time": "00:30:00",
           "episode_number": ""
@@ -112,132 +133,132 @@
       ]
     },
     "tomorrow": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "programs": [
         {
-          "show_name": "Jodoh Ditukar Di Luar Nalar",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/JDDLN.svg",
+          "show_name": "Bolak-Balik Belok Mondar-Mandir",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=BBM",
           "start_time": "00:00:00",
           "end_time": "00:30:00",
           "episode_number": ""
         },
         {
-          "show_name": "Model Cantik Juragan Itik",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/MCJI.svg",
+          "show_name": "Kalung Pembawa Jodoh",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=KPJ",
           "start_time": "00:30:00",
           "end_time": "01:45:00",
           "episode_number": ""
         },
         {
-          "show_name": "Sinema Malam",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/SM.svg",
+          "show_name": "Cinta Butuh Nyali",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CBN",
           "start_time": "01:45:00",
           "end_time": "03:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "Sinema Dini Hari",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/SDH.svg",
+          "show_name": "Antara Cinta & Gadis Bakpia",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=AC&GB",
           "start_time": "03:00:00",
           "end_time": "04:00:00",
           "episode_number": ""
         },
         {
           "show_name": "Barakallah",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/B.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=B",
           "start_time": "04:00:00",
           "end_time": "04:30:00",
           "episode_number": ""
         },
         {
           "show_name": "Buser",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/B.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=B",
           "start_time": "04:30:00",
           "end_time": "05:00:00",
           "episode_number": ""
         },
         {
           "show_name": "Liputan 6 Pagi (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/L6P.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=L6P(",
           "start_time": "05:00:00",
           "end_time": "06:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "Halo Selebriti",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/HS.svg",
+          "show_name": "Point Of View",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=POV",
           "start_time": "06:00:00",
+          "end_time": "06:30:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Halo Selebriti",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=HS",
+          "start_time": "06:30:00",
           "end_time": "07:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "Pop Up!",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/PU.svg",
+          "show_name": "Karnaval SCTV (L)",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=KS(",
           "start_time": "07:00:00",
-          "end_time": "08:00:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Mendang-Mending Tar Bilek Lagi",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/MTBL.svg",
-          "start_time": "08:00:00",
           "end_time": "10:00:00",
           "episode_number": ""
         },
         {
-          "show_name": "SCTV FTV Pagi",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/SFP.svg",
+          "show_name": "Kalau Cewek Ini Baik Apa Jahat",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=KCIBA",
           "start_time": "10:00:00",
           "end_time": "12:00:00",
           "episode_number": ""
         },
         {
           "show_name": "Liputan 6 Siang (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/L6S.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=L6S(",
           "start_time": "12:00:00",
           "end_time": "12:30:00",
           "episode_number": ""
         },
         {
           "show_name": "Samudra Cinta",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/SC.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=SC",
           "start_time": "12:30:00",
           "end_time": "14:15:00",
           "episode_number": ""
         },
         {
           "show_name": "Karnaval SCTV (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/KS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=KS(",
           "start_time": "14:15:00",
           "end_time": "17:15:00",
           "episode_number": ""
         },
         {
           "show_name": "Cinta Seluas Samudra",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/CSS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CSS",
           "start_time": "17:15:00",
           "end_time": "19:30:00",
           "episode_number": ""
         },
         {
           "show_name": "Wajah Cinta Yang Lain",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/WCYL.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=WCYL",
           "start_time": "19:30:00",
           "end_time": "21:15:00",
           "episode_number": ""
         },
         {
           "show_name": "Kesetiaan",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/K.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=K",
           "start_time": "21:15:00",
-          "end_time": "23:00:00",
+          "end_time": "23:30:00",
           "episode_number": ""
         },
         {
-          "show_name": "FTV Primetime",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/sctv/FP.svg",
-          "start_time": "23:00:00",
-          "end_time": "00:30:00",
+          "show_name": "Premier League (L)",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=PL(",
+          "start_time": "23:30:00",
+          "end_time": "01:30:00",
           "episode_number": ""
         }
       ]
