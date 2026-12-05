@@ -2,104 +2,119 @@
   "channel_name": "RCTI",
   "schedule": {
     "today": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "programs": [
         {
           "show_name": "Jangan Bercerai Bunda",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/rcti/JBB.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=JBB",
           "start_time": "00:00:00",
-          "end_time": "02:15:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Bundesliga: FCB Vs PAD (L)",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/rcti/BFVP.svg",
-          "start_time": "02:15:00",
-          "end_time": "04:30:00",
+          "end_time": "02:00:00",
           "episode_number": ""
         },
         {
           "show_name": "Roman Picisan",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/rcti/RP.svg",
-          "start_time": "04:30:00",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=RP",
+          "start_time": "02:00:00",
+          "end_time": "03:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Mujizat Itu Nyata",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MIN",
+          "start_time": "03:00:00",
+          "end_time": "03:30:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Roman Picisan",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=RP",
+          "start_time": "03:30:00",
+          "end_time": "04:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Roman Picisan",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=RP",
+          "start_time": "04:00:00",
           "end_time": "05:45:00",
           "episode_number": ""
         },
         {
           "show_name": "Upin & Ipin",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/rcti/U.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=U&I",
           "start_time": "05:45:00",
           "end_time": "08:00:00",
           "episode_number": ""
         },
         {
           "show_name": "Entong",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/rcti/E.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=E",
           "start_time": "08:00:00",
           "end_time": "10:15:00",
           "episode_number": ""
         },
         {
-          "show_name": "Titus The Detective",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/rcti/TTD.svg",
+          "show_name": "Kiko",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=K",
           "start_time": "10:15:00",
           "end_time": "10:45:00",
           "episode_number": ""
         },
         {
           "show_name": "Ikatan Cinta Aldebaran & Andin",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/rcti/ICA.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ICA&A",
           "start_time": "10:45:00",
-          "end_time": "16:30:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Oke Chef RCTI",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/rcti/OCR.svg",
-          "start_time": "16:30:00",
           "end_time": "17:30:00",
           "episode_number": ""
         },
         {
           "show_name": "Tertulis Untuk Kita",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/rcti/TUK.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TUK",
           "start_time": "17:30:00",
           "end_time": "19:00:00",
           "episode_number": ""
         },
         {
           "show_name": "Terikat Janji",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/rcti/TJ.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TJ",
           "start_time": "19:00:00",
           "end_time": "20:30:00",
           "episode_number": ""
         },
         {
           "show_name": "Terbaik Itu Kamu",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/rcti/TIK.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TIK",
           "start_time": "20:30:00",
           "end_time": "22:00:00",
           "episode_number": ""
         },
         {
           "show_name": "Microdrama+",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/rcti/M.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=M",
           "start_time": "22:00:00",
-          "end_time": "23:00:00",
+          "end_time": "23:15:00",
           "episode_number": ""
         },
         {
-          "show_name": "Tiger & Crane",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/rcti/T.svg",
-          "start_time": "23:00:00",
-          "end_time": "00:00:00",
+          "show_name": "Bundesliga: ELV Vs VFB (L)",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=BEVV(",
+          "start_time": "23:15:00",
+          "end_time": "01:30:00",
           "episode_number": ""
         }
       ]
     },
     "tomorrow": {
-      "date": "2026-12-06",
-      "programs": []
+      "date": "2026-12-07",
+      "programs": [
+        {
+          "show_name": "Bundesliga: ELV Vs VFB (L)",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=BEVV(",
+          "start_time": "00:00:00",
+          "end_time": "01:30:00",
+          "episode_number": ""
+        }
+      ]
     }
   }
 }

@@ -2,172 +2,179 @@
   "channel_name": "HITS MOVIES",
   "schedule": {
     "today": {
-      "date": "2026-12-05",
-      "programs": [
-        {
-          "show_name": "Apollo 13",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/A1.svg",
-          "start_time": "00:00:00",
-          "end_time": "01:45:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Legally Blonde",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/LB.svg",
-          "start_time": "01:45:00",
-          "end_time": "03:45:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Honey",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/H.svg",
-          "start_time": "03:45:00",
-          "end_time": "05:45:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Ice Castles",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/IC.svg",
-          "start_time": "05:45:00",
-          "end_time": "07:45:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "The English Patient",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/TEP.svg",
-          "start_time": "07:45:00",
-          "end_time": "10:45:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Legally Blonde",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/LB.svg",
-          "start_time": "10:45:00",
-          "end_time": "12:45:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Honey",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/H.svg",
-          "start_time": "12:45:00",
-          "end_time": "14:45:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Ice Castles",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/IC.svg",
-          "start_time": "14:45:00",
-          "end_time": "16:45:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "The Specialist",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/TS.svg",
-          "start_time": "16:45:00",
-          "end_time": "19:00:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "The Karate Kid",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/TKK.svg",
-          "start_time": "19:00:00",
-          "end_time": "21:45:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "The Matrix",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/TM.svg",
-          "start_time": "21:45:00",
-          "end_time": "00:15:00",
-          "episode_number": ""
-        }
-      ]
-    },
-    "tomorrow": {
       "date": "2026-12-06",
       "programs": [
         {
           "show_name": "The Matrix",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/TM.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TM",
           "start_time": "00:00:00",
           "end_time": "00:15:00",
           "episode_number": ""
         },
         {
           "show_name": "Liar Liar",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/LL.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=LL",
           "start_time": "00:15:00",
           "end_time": "02:00:00",
           "episode_number": ""
         },
         {
           "show_name": "The Specialist",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/TS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TS",
           "start_time": "02:00:00",
           "end_time": "04:15:00",
           "episode_number": ""
         },
         {
           "show_name": "The Karate Kid",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/TKK.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TKK",
           "start_time": "04:15:00",
           "end_time": "07:00:00",
           "episode_number": ""
         },
         {
           "show_name": "The Matrix",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/TM.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TM",
           "start_time": "07:00:00",
           "end_time": "09:30:00",
           "episode_number": ""
         },
         {
           "show_name": "Honey",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/H.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=H",
           "start_time": "09:30:00",
           "end_time": "11:30:00",
           "episode_number": ""
         },
         {
           "show_name": "The Specialist",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/TS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TS",
           "start_time": "11:30:00",
           "end_time": "13:45:00",
           "episode_number": ""
         },
         {
           "show_name": "The Karate Kid",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/TKK.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TKK",
           "start_time": "13:45:00",
           "end_time": "16:30:00",
           "episode_number": ""
         },
         {
           "show_name": "The Matrix",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/TM.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TM",
           "start_time": "16:30:00",
           "end_time": "19:00:00",
           "episode_number": ""
         },
         {
           "show_name": "Cry Baby",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/CB.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CB",
           "start_time": "19:00:00",
           "end_time": "21:00:00",
           "episode_number": ""
         },
         {
           "show_name": "Apollo 13",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/A1.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=A1",
           "start_time": "21:00:00",
           "end_time": "23:45:00",
           "episode_number": ""
         },
         {
           "show_name": "Honey",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/hits-movies/H.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=H",
           "start_time": "23:45:00",
           "end_time": "01:45:00",
+          "episode_number": ""
+        }
+      ]
+    },
+    "tomorrow": {
+      "date": "2026-12-07",
+      "programs": [
+        {
+          "show_name": "Honey",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=H",
+          "start_time": "00:00:00",
+          "end_time": "01:45:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Samson And Delilah",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=SAD",
+          "start_time": "01:45:00",
+          "end_time": "04:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Cry Baby",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CB",
+          "start_time": "04:00:00",
+          "end_time": "06:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Apollo 13",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=A1",
+          "start_time": "06:00:00",
+          "end_time": "08:45:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "The Scorpion King",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TSK",
+          "start_time": "08:45:00",
+          "end_time": "10:30:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Cry Baby",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CB",
+          "start_time": "10:30:00",
+          "end_time": "12:30:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Apollo 13",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=A1",
+          "start_time": "12:30:00",
+          "end_time": "15:15:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Teenage Mutant Ninja Turtles",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TMNT",
+          "start_time": "15:15:00",
+          "end_time": "17:15:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Puss In Boots",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=PIB",
+          "start_time": "17:15:00",
+          "end_time": "19:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "The Mask",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TM",
+          "start_time": "19:00:00",
+          "end_time": "21:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Shooter",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=S",
+          "start_time": "21:00:00",
+          "end_time": "23:15:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Teenage Mutant Ninja Turtles",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TMNT",
+          "start_time": "23:15:00",
+          "end_time": "01:15:00",
           "episode_number": ""
         }
       ]

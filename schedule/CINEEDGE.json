@@ -2,214 +2,221 @@
   "channel_name": "CINEEDGE",
   "schedule": {
     "today": {
-      "date": "2026-12-05",
-      "programs": [
-        {
-          "show_name": "Meteor Apocalypse",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/MA.svg",
-          "start_time": "00:00:00",
-          "end_time": "00:32:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Bridge Of Dragons",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/BOD.svg",
-          "start_time": "00:32:00",
-          "end_time": "02:11:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Death Squad",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/DS.svg",
-          "start_time": "02:11:00",
-          "end_time": "04:24:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Last Knights",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/LK.svg",
-          "start_time": "04:24:00",
-          "end_time": "06:21:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Poker Face",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/PF.svg",
-          "start_time": "06:21:00",
-          "end_time": "08:12:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Kidnapping Mr. Heineken",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/KMH.svg",
-          "start_time": "08:12:00",
-          "end_time": "09:53:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Deadly Vendetta",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/DV.svg",
-          "start_time": "09:53:00",
-          "end_time": "11:56:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Spooks: The Greater Good",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/STGG.svg",
-          "start_time": "11:56:00",
-          "end_time": "13:52:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Deadly Vendetta",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/DV.svg",
-          "start_time": "13:52:00",
-          "end_time": "15:30:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Drive Hard",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/DH.svg",
-          "start_time": "15:30:00",
-          "end_time": "17:00:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Blindsided",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/B.svg",
-          "start_time": "17:00:00",
-          "end_time": "18:30:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Death Squad",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/DS.svg",
-          "start_time": "18:30:00",
-          "end_time": "20:47:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Tapped Out",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/TO.svg",
-          "start_time": "20:47:00",
-          "end_time": "22:44:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Premonition",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/P.svg",
-          "start_time": "22:44:00",
-          "end_time": "00:26:00",
-          "episode_number": ""
-        }
-      ]
-    },
-    "tomorrow": {
       "date": "2026-12-06",
       "programs": [
         {
           "show_name": "Premonition",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/P.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=P",
           "start_time": "00:00:00",
           "end_time": "00:26:00",
           "episode_number": ""
         },
         {
           "show_name": "Crossing Point",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/CP.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CP",
           "start_time": "00:26:00",
           "end_time": "02:03:00",
           "episode_number": ""
         },
         {
           "show_name": "Deadly Vendetta",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/DV.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=DV",
           "start_time": "02:03:00",
           "end_time": "04:00:00",
           "episode_number": ""
         },
         {
           "show_name": "Tactical Force",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/TF.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TF",
           "start_time": "04:00:00",
           "end_time": "05:49:00",
           "episode_number": ""
         },
         {
           "show_name": "Deadly Vendetta",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/DV.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=DV",
           "start_time": "05:49:00",
           "end_time": "07:28:00",
           "episode_number": ""
         },
         {
           "show_name": "Safe House",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/SH.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=SH",
           "start_time": "07:28:00",
           "end_time": "08:53:00",
           "episode_number": ""
         },
         {
           "show_name": "Last Knights",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/LK.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=LK",
           "start_time": "08:53:00",
           "end_time": "10:50:00",
           "episode_number": ""
         },
         {
           "show_name": "Death Squad",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/DS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=DS",
           "start_time": "10:50:00",
           "end_time": "12:26:00",
           "episode_number": ""
         },
         {
           "show_name": "The Package",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/TP.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TP",
           "start_time": "12:26:00",
           "end_time": "14:03:00",
           "episode_number": ""
         },
         {
           "show_name": "One Shot",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/OS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=OS",
           "start_time": "14:03:00",
           "end_time": "15:46:00",
           "episode_number": ""
         },
         {
           "show_name": "Thunder Run",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/TR.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TR",
           "start_time": "15:46:00",
           "end_time": "17:49:00",
           "episode_number": ""
         },
         {
           "show_name": "Incoming",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/I.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=I",
           "start_time": "17:49:00",
           "end_time": "19:21:00",
           "episode_number": ""
         },
         {
           "show_name": "Deadly Vendetta",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/DV.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=DV",
           "start_time": "19:21:00",
           "end_time": "21:14:00",
           "episode_number": ""
         },
         {
           "show_name": "Gold Of Rio Bravo: Sheriff...",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/GORBS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=GORBS",
           "start_time": "21:14:00",
           "end_time": "22:57:00",
           "episode_number": ""
         },
         {
           "show_name": "Deadly Vendetta",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/cineedge/DV.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=DV",
           "start_time": "22:57:00",
           "end_time": "01:14:00",
+          "episode_number": ""
+        }
+      ]
+    },
+    "tomorrow": {
+      "date": "2026-12-07",
+      "programs": [
+        {
+          "show_name": "Deadly Vendetta",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=DV",
+          "start_time": "00:00:00",
+          "end_time": "01:14:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Showdown In Manila",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=SIM",
+          "start_time": "01:14:00",
+          "end_time": "02:38:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Clash Of The Empires",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=COTE",
+          "start_time": "02:38:00",
+          "end_time": "04:12:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Death Squad",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=DS",
+          "start_time": "04:12:00",
+          "end_time": "05:53:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Renegades",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=R",
+          "start_time": "05:53:00",
+          "end_time": "07:29:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Every Last One Of Them",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=ELOOT",
+          "start_time": "07:29:00",
+          "end_time": "09:04:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Renegades",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=R",
+          "start_time": "09:04:00",
+          "end_time": "10:41:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Deadly Vendetta",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=DV",
+          "start_time": "10:41:00",
+          "end_time": "12:28:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "The System",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TS",
+          "start_time": "12:28:00",
+          "end_time": "14:20:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Deadly Vendetta",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=DV",
+          "start_time": "14:20:00",
+          "end_time": "16:33:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Behemoth",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=B",
+          "start_time": "16:33:00",
+          "end_time": "17:58:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Disturbing The Peace",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=DTP",
+          "start_time": "17:58:00",
+          "end_time": "19:31:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Death Squad",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=DS",
+          "start_time": "19:31:00",
+          "end_time": "21:36:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Cash Out",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CO",
+          "start_time": "21:36:00",
+          "end_time": "23:10:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Trading Paint",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=TP",
+          "start_time": "23:10:00",
+          "end_time": "00:50:00",
           "episode_number": ""
         }
       ]

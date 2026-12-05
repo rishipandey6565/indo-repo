@@ -2,228 +2,221 @@
   "channel_name": "IMC",
   "schedule": {
     "today": {
-      "date": "2026-12-05",
-      "programs": [
-        {
-          "show_name": "Kawin Kontrak",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/KK.svg",
-          "start_time": "00:00:00",
-          "end_time": "01:05:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Melodi Cinta Rhoma Irama",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/MCRI.svg",
-          "start_time": "01:05:00",
-          "end_time": "03:35:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Pulau Hantu 3",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/PH3.svg",
-          "start_time": "03:35:00",
-          "end_time": "04:50:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Bing Slamet Sibuk",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/BSS.svg",
-          "start_time": "04:50:00",
-          "end_time": "06:25:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Bing Slamet Dukun Palsu",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/BSDP.svg",
-          "start_time": "06:25:00",
-          "end_time": "08:00:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Menggapai Matahari 2",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/MM2.svg",
-          "start_time": "08:00:00",
-          "end_time": "09:30:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Senggol Bacok",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/SB.svg",
-          "start_time": "09:30:00",
-          "end_time": "11:00:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Toilet 105",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/T1.svg",
-          "start_time": "11:00:00",
-          "end_time": "12:25:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Skandal",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/S.svg",
-          "start_time": "12:25:00",
-          "end_time": "13:40:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Satu Kecupan",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/SK.svg",
-          "start_time": "13:40:00",
-          "end_time": "15:05:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "El",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/E.svg",
-          "start_time": "15:05:00",
-          "end_time": "16:35:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "100% Halal",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/1H.svg",
-          "start_time": "16:35:00",
-          "end_time": "18:20:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Menerjang Badai",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/MB.svg",
-          "start_time": "18:20:00",
-          "end_time": "20:00:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Love You Love You Not",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/LYLYN.svg",
-          "start_time": "20:00:00",
-          "end_time": "22:00:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Cinta Tapi Beda",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/CTB.svg",
-          "start_time": "22:00:00",
-          "end_time": "23:35:00",
-          "episode_number": ""
-        },
-        {
-          "show_name": "Kawin Kontrak Lagi",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/KKL.svg",
-          "start_time": "23:35:00",
-          "end_time": "01:25:00",
-          "episode_number": ""
-        }
-      ]
-    },
-    "tomorrow": {
       "date": "2026-12-06",
       "programs": [
         {
           "show_name": "Kawin Kontrak Lagi",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/KKL.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=KKL",
           "start_time": "00:00:00",
           "end_time": "01:25:00",
           "episode_number": ""
         },
         {
           "show_name": "Kawin Kontrak",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/KK.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=KK",
           "start_time": "01:25:00",
           "end_time": "03:15:00",
           "episode_number": ""
         },
         {
           "show_name": "Pulau Hantu 2",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/PH2.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=PH2",
           "start_time": "03:15:00",
           "end_time": "04:45:00",
           "episode_number": ""
         },
         {
           "show_name": "Misteri Gunung Merapi",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/MGM.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MGM",
           "start_time": "04:45:00",
           "end_time": "06:40:00",
           "episode_number": ""
         },
         {
           "show_name": "Si Manis Jembatan Ancol",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/SMJA.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=SMJA",
           "start_time": "06:40:00",
           "end_time": "08:40:00",
           "episode_number": ""
         },
         {
           "show_name": "Cowok Bikin Pusing",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/CBP.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CBP",
           "start_time": "08:40:00",
           "end_time": "10:10:00",
           "episode_number": ""
         },
         {
           "show_name": "Warkop: Pintar-Pintar Bodoh",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/WPB.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=WPB",
           "start_time": "10:10:00",
           "end_time": "11:40:00",
           "episode_number": ""
         },
         {
           "show_name": "Ummi Aminah",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/UA.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=UA",
           "start_time": "11:40:00",
           "end_time": "13:25:00",
           "episode_number": ""
         },
         {
           "show_name": "Pesan Dari Surga",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/PDS.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=PDS",
           "start_time": "13:25:00",
           "end_time": "15:05:00",
           "episode_number": ""
         },
         {
           "show_name": "Mati Muda Di Pelukan Janda",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/MMDPJ.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MMDPJ",
           "start_time": "15:05:00",
           "end_time": "16:25:00",
           "episode_number": ""
         },
         {
           "show_name": "Baby Blues",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/BB.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=BB",
           "start_time": "16:25:00",
           "end_time": "18:10:00",
           "episode_number": ""
         },
         {
           "show_name": "Kuntilanak 3",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/K3.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=K3",
           "start_time": "18:10:00",
           "end_time": "20:00:00",
           "episode_number": ""
         },
         {
           "show_name": "Berangkat",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/B.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=B",
           "start_time": "20:00:00",
           "end_time": "21:35:00",
           "episode_number": ""
         },
         {
           "show_name": "Menggapai Matahari",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/MM.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MM",
           "start_time": "21:35:00",
           "end_time": "23:00:00",
           "episode_number": ""
         },
         {
           "show_name": "Kawin Kontrak 3",
-          "show_logo": "https://cdn.tvjadwal.id/wp-content/uploads/downloaded-images/imc/KK3.svg",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=KK3",
           "start_time": "23:00:00",
           "end_time": "00:30:00",
+          "episode_number": ""
+        }
+      ]
+    },
+    "tomorrow": {
+      "date": "2026-12-07",
+      "programs": [
+        {
+          "show_name": "Kawin Kontrak 3",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=KK3",
+          "start_time": "00:00:00",
+          "end_time": "00:30:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Sunan Kalijaga",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=SK",
+          "start_time": "00:30:00",
+          "end_time": "02:45:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Kawin Kontrak Lagi",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=KKL",
+          "start_time": "02:45:00",
+          "end_time": "04:35:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Kabut Sutra Ungu",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=KSU",
+          "start_time": "04:35:00",
+          "end_time": "07:25:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "100% Halal",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=1H",
+          "start_time": "07:25:00",
+          "end_time": "09:10:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Menerjang Badai",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=MB",
+          "start_time": "09:10:00",
+          "end_time": "10:50:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Love You Love You Not",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=LYLYN",
+          "start_time": "10:50:00",
+          "end_time": "12:50:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Cinta Tapi Beda",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CTB",
+          "start_time": "12:50:00",
+          "end_time": "14:25:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Toilet 105",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=T1",
+          "start_time": "14:25:00",
+          "end_time": "15:50:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Skandal",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=S",
+          "start_time": "15:50:00",
+          "end_time": "17:05:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Satu Kecupan",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=SK",
+          "start_time": "17:05:00",
+          "end_time": "18:30:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "El",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=E",
+          "start_time": "18:30:00",
+          "end_time": "20:00:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Dunia Mereka",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=DM",
+          "start_time": "20:00:00",
+          "end_time": "21:35:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Gentayangan",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=G",
+          "start_time": "21:35:00",
+          "end_time": "23:05:00",
+          "episode_number": ""
+        },
+        {
+          "show_name": "Cinta Kembar",
+          "show_logo": "https://placehold.co/100x100/dc2626/ffffff?text=CK",
+          "start_time": "23:05:00",
+          "end_time": "00:40:00",
           "episode_number": ""
         }
       ]
