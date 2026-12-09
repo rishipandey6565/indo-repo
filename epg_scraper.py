@@ -8,10 +8,12 @@ from datetime import datetime, timedelta, time
 from zoneinfo import ZoneInfo
 import re
 import io
+import time as time_module
 
 # --- Configuration ---
 EPG_URLS = [
     "https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz",
+    "https://iptv-epg.org/files/epg-id.xml",
 ]
 
 CHANNEL_FILE = "channel.txt"
@@ -63,18 +65,60 @@ def load_target_channels():
         logging.error(f"Error reading channel file: {e}")
     return targets
 
+def normalize_channel_id(channel_id):
+    return re.sub(r'[^a-z0-9]', '', channel_id.lower())
+
+
 def extract_episode_from_title(title, current_episode):
     if current_episode:
         return title, current_episode
 
+    # Match patterns like "Oshi No Ko S2, Ep 14" or "Show Name S1 Ep. 5"
+    s_ep_match = re.search(r'^(.*?)[\s,\-]+(S\d+[\s,]+Eps?\.?\s*\d+)$', title, re.IGNORECASE)
+    if s_ep_match:
+        clean_title = s_ep_match.group(1).strip(" ,-")
+        new_episode = s_ep_match.group(2).strip()
+        return clean_title, new_episode
+
     match = re.search(r'^(.*?)[\s\-]+(Eps\.?\s*(\d+))$', title, re.IGNORECASE)
-    
     if match:
         clean_title = match.group(1).strip()
         new_episode = f"Eps -{match.group(3)}"
         return clean_title, new_episode
-    
+
+    # Match standalone "Ep 14" / "Ep. 14"
+    ep_match = re.search(r'^(.*?)[\s,\-]+(Ep\.?\s*\d+)$', title, re.IGNORECASE)
+    if ep_match:
+        clean_title = ep_match.group(1).strip(" ,-")
+        new_episode = ep_match.group(2).strip()
+        return clean_title, new_episode
+
     return title, ""
+
+
+def fetch_epg_root(url, retries=3):
+    """Fetch an EPG XML or .xml.gz URL and return its parsed XML root."""
+    headers = {"User-Agent": "Mozilla/5.0 (compatible; EPGScraper/1.0)"}
+    last_error = None
+
+    for attempt in range(1, retries + 1):
+        try:
+            response = requests.get(url, headers=headers, timeout=60)
+            response.raise_for_status()
+            content = response.content
+
+            if url.lower().endswith(".gz") or content[:2] == b"\x1f\x8b":
+                with gzip.GzipFile(fileobj=io.BytesIO(content)) as gz:
+                    content = gz.read()
+
+            return ET.fromstring(content)
+        except Exception as e:
+            last_error = e
+            logging.warning(f"Attempt {attempt}/{retries} failed for {url}: {e}")
+            if attempt < retries:
+                time_module.sleep(2 * attempt)
+
+    raise last_error
 
 def main():
     logging.info("Starting EPG Scrape run.")
@@ -88,43 +132,46 @@ def main():
     now_local = datetime.now(tz)
     
     today_date = now_local.date()
-    tomorrow_date = today_date + timedelta(days=1)
-    
-    # Removed output_dir from these dictionaries
-    target_days = {
-        "today": {
-            "date_obj": today_date,
-            "start": datetime.combine(today_date, time.min).replace(tzinfo=tz),
-            "end": datetime.combine(today_date, time.max).replace(tzinfo=tz),
-            "data": {} 
-        },
-        "tomorrow": {
-            "date_obj": tomorrow_date,
-            "start": datetime.combine(tomorrow_date, time.min).replace(tzinfo=tz),
-            "end": datetime.combine(tomorrow_date, time.max).replace(tzinfo=tz),
+
+    target_days = {}
+    for offset in range(7):
+        day_date = today_date + timedelta(days=offset)
+        day_key = str(day_date)
+        target_days[day_key] = {
+            "date_obj": day_date,
+            "start": datetime.combine(day_date, time.min).replace(tzinfo=tz),
+            "end": datetime.combine(day_date, time.max).replace(tzinfo=tz),
             "data": {}
         }
-    }
 
     for day_key in target_days:
         for cid in target_channels:
             target_days[day_key]["data"][cid] = []
 
+    norm_to_cid = {}
+    for cid in target_channels:
+        norm_to_cid.setdefault(normalize_channel_id(cid), cid)
+
+    missing_channels = set(target_channels.keys())
+
     for url in EPG_URLS:
-        logging.info(f"Fetching {url}...")
+        if not missing_channels:
+            logging.info("All target channels populated. Skipping remaining sources.")
+            break
+
+        logging.info(f"Fetching {url} for {len(missing_channels)} channel(s)...")
         try:
-            response = requests.get(url, timeout=60)
-            response.raise_for_status()
-            
-            with gzip.GzipFile(fileobj=io.BytesIO(response.content)) as gz:
-                xml_content = gz.read()
-            
-            root = ET.fromstring(xml_content)
+            root = fetch_epg_root(url)
+            matched_in_source = set()
 
             for programme in root.findall('programme'):
-                channel_id = programme.get('channel')
-                
-                if channel_id not in target_channels:
+                raw_channel_id = programme.get('channel') or ""
+                if raw_channel_id in target_channels:
+                    channel_id = raw_channel_id
+                else:
+                    channel_id = norm_to_cid.get(normalize_channel_id(raw_channel_id))
+
+                if not channel_id or channel_id not in missing_channels:
                     continue
 
                 start_raw = programme.get('start')
@@ -145,8 +192,12 @@ def main():
                     if start_local < day_end and stop_local > day_start:
                         
                         # --- Extraction & Cleaning Logic ---
-                        title_text = programme.find("title").text if programme.find("title") is not None else "Unknown Title"
-                        episode_text = programme.find("episode-num").text if programme.find("episode-num") is not None else ""
+                        title_el = programme.find("title")
+                        title_text = title_el.text.strip() if title_el is not None and title_el.text else "Unknown Title"
+                        if title_text.lower() == "no data":
+                            continue
+                        ep_el = programme.find("episode-num")
+                        episode_text = ep_el.text if ep_el is not None and ep_el.text else ""
                         
                         final_title, final_episode = extract_episode_from_title(title_text, episode_text)
                         show_logo = generate_show_logo(final_title)
@@ -168,46 +219,41 @@ def main():
                         }
                         
                         target_days[day_key]["data"][channel_id].append(entry)
+                        matched_in_source.add(channel_id)
+
+            missing_channels -= matched_in_source
+            logging.info(f"Matched {len(matched_in_source)} channel(s) from {url}. Remaining missing: {len(missing_channels)}")
 
         except Exception as e:
             logging.error(f"Failed to process {url}: {e}")
 
     # --- Write Files Logic ---
     os.makedirs(OUTPUT_DIR, exist_ok=True)
-    
-    date_today_str = str(target_days["today"]["date_obj"])
-    date_tomorrow_str = str(target_days["tomorrow"]["date_obj"])
 
     for cid, c_name in target_channels.items():
-        # Fetch the programs for this specific channel for both days
-        programs_today = target_days["today"]["data"].get(cid, [])
-        programs_tomorrow = target_days["tomorrow"]["data"].get(cid, [])
+        channel_schedule = {}
+        for day_key, day_info in target_days.items():
+            programs = day_info["data"].get(cid, [])
+            if not programs:
+                continue
+            programs.sort(key=lambda x: x["start_time"])
+            channel_schedule[day_key] = {
+                "date": day_key,
+                "programs": programs
+            }
 
-        # Skip writing the file if the channel has absolutely no data for either day
-        if not programs_today and not programs_tomorrow:
+        # Skip writing the file if the channel has absolutely no data for any day
+        if not channel_schedule:
             continue
-
-        programs_today.sort(key=lambda x: x["start_time"])
-        programs_tomorrow.sort(key=lambda x: x["start_time"])
 
         file_name = f"{sanitize_filename(c_name)}.json"
         file_path = os.path.join(OUTPUT_DIR, file_name)
-        
-        # New JSON Structure containing both days
+
         output_json = {
             "channel_name": c_name,
-            "schedule": {
-                "today": {
-                    "date": date_today_str,
-                    "programs": programs_today
-                },
-                "tomorrow": {
-                    "date": date_tomorrow_str,
-                    "programs": programs_tomorrow
-                }
-            }
+            "schedule": channel_schedule
         }
-        
+
         with open(file_path, 'w', encoding='utf-8') as f:
             json.dump(output_json, f, indent=2, ensure_ascii=False)
     

@@ -49,9 +49,9 @@ def process_json_file(json_path: Path):
     
     unique_urls = {}
 
-    # Extract unique URLs from both today and tomorrow
-    for day in ["today", "tomorrow"]:
-        programs = schedule_data.get(day, {}).get("programs", [])
+    # Extract unique URLs across all available days
+    for day_data in schedule_data.values():
+        programs = day_data.get("programs", [])
         for program in programs:
             url = program.get("show_logo")
             if url:
@@ -69,9 +69,9 @@ def process_json_file(json_path: Path):
         for future in as_completed(futures):
             future.result()
 
-    # Update JSON URLs for both today and tomorrow
-    for day in ["today", "tomorrow"]:
-        programs = schedule_data.get(day, {}).get("programs", [])
+    # Update JSON URLs across all available days
+    for day_data in schedule_data.values():
+        programs = day_data.get("programs", [])
         for program in programs:
             url = program.get("show_logo")
             if url and url in unique_urls:
