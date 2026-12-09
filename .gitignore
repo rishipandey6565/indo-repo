@@ -38,6 +38,9 @@ Thumbs.db
 *.tmp
 *.temp
 
+# Generated EPG data and downloaded logos
+schedule/
+downloaded-images/
+
 # Don't ignore these - they should be committed
-!schedule/
 !scrape.log
