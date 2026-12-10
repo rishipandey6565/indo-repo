@@ -1,6 +1,0 @@
-2026-12-10 02:24:09,622 - INFO - Starting EPG Scrape run.
-2026-12-10 02:24:09,624 - INFO - Fetching https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz for 87 channel(s)...
-2026-12-10 02:24:12,613 - INFO - Matched 71 channel(s) from https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz. Remaining missing: 16
-2026-12-10 02:24:12,613 - INFO - Fetching https://iptv-epg.org/files/epg-id.xml for 16 channel(s)...
-2026-12-10 02:24:15,608 - INFO - Matched 2 channel(s) from https://iptv-epg.org/files/epg-id.xml. Remaining missing: 14
-2026-12-10 02:24:15,777 - INFO - Scrape finished.
